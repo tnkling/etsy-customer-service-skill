@@ -4,6 +4,16 @@ Turn buyer messages, screenshots and shop policies into replies you can review a
 
 **[Download for Claude](https://github.com/tnkling/etsy-customer-service-skill/releases/latest/download/etsy-customer-service-skill.zip)** · **[Download for Gemini Apps](https://github.com/tnkling/etsy-customer-service-skill/releases/latest/download/etsy-customer-service-skill-gemini.zip)** · [Install in a coding agent](#coding-agents)
 
+## Choose a mode
+
+| Mode | Example request | What happens |
+| --- | --- | --- |
+| Manual (default) | “Draft a reply to this buyer.” | Review one conversation. Nothing is sent by default. |
+| Proactive | “Review these unread threads once. Flag urgent issues and draft replies.” | Prioritize a batch for seller review. Recurring checks require a separate scheduler and authorized source. |
+| Automatic | “Simulate an English FAQ rule for finding instant downloads.” | Preview eligible replies and exceptions. Live delivery requires explicit rule approval, a permitted messaging integration and duplicate protection. |
+
+[Mode setup and safeguards](references/modes.md) include an example rule, escalation criteria and the offline decision checker. Installing the skill does not activate a schedule or grant inbox access. An automatic run holds complaints, refunds, order changes, cases and ambiguous requests for a person. Suspected scams get no reply.
+
 ## Example
 
 **Seller context** — A customer sent a clear photo of a cracked mug. The seller has authorized a free replacement or a full refund. Neither has been processed.
