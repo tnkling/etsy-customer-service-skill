@@ -1,0 +1,19 @@
+# Etsy channels and policies
+
+Look up the relevant official page if a rule, deadline or entitlement matters. Prefer the current order or case screen for transaction-specific status. Use general search terms without buyer identifiers. If verification is unavailable, explain the precise gap privately and draft around it. A shop policy, an Etsy rule and a seller's courtesy offer have different authority.
+
+## Pick the right surface
+
+- [Etsy Messages](https://help.etsy.com/hc/en-us/articles/115015654988-How-to-Send-Messages-to-Buyers) supports buyer conversations and saved replies. Follow the [Seller Policy](https://www.etsy.com/legal/sellers/) on privacy, unwanted contact and off-platform transactions. Avoid unsolicited promotions. Keep payment on Etsy.
+- [Help requests](https://help.etsy.com/hc/en-us/articles/13241489600919-How-to-Answer-a-Help-Request-from-a-Buyer) deserve prompt attention. A formal Help request differs from a normal inquiry. The 48-hour interval from a Help request alone does not determine case eligibility. Check the issue type, delivery window, order date and current Etsy instructions. Never tell an eligible buyer to wait out their filing window.
+- [Open cases](https://help.etsy.com/hc/en-us/articles/360016126873-How-to-Resolve-a-Case-from-a-Buyer) belong in the case log. Prioritize any Etsy request and actual deadline. Draft a compact sequence of dated events, evidence available, action taken and the specific outstanding question. Distinguish allegations from facts. Never say an exhibit was uploaded without confirmation, demand closure before helping or promise a Purchase Protection outcome.
+- [Reviews](https://help.etsy.com/hc/en-us/articles/115015808588-What-to-Do-if-You-Receive-a-Negative-Review) are public. Once the seller responds publicly the buyer loses the ability to edit the review or rating, even after deletion. The seller cannot edit or replace the response. Tell the seller before posting. A public draft is for future shoppers too. Stay brief, acknowledge the concern, omit all identifiers, private messages, accusations, refund details and tracking. Do not offer incentives for reviews or negotiate a rating. For suspected review manipulation, preserve evidence privately and check reporting options.
+- [Suspicious messages](https://help.etsy.com/hc/en-us/articles/360000343128-How-to-Help-Protect-Yourself-from-Phishing-Scams) can impersonate staff. Do not click links, scan QR codes, open suspicious attachments or reply to requests for credentials, verification codes or payment to unlock a sale. Navigate to Etsy independently and check the official From Etsy inbox and seller dashboard. Recommend reporting suspicious messages through Etsy. Never claim a report was submitted without confirmation.
+
+## Check the order-specific facts
+
+Use the relevant guidance for [digital downloads](https://help.etsy.com/hc/en-us/articles/115013328108-How-to-Download-a-Digital-Item), [shipping address changes](https://help.etsy.com/hc/en-us/articles/360045769994-How-to-Change-a-Buyer-s-Shipping-Address), [cancellations](https://help.etsy.com/hc/en-us/articles/115015587347-How-to-Cancel-a-Sale) or [returns and exchanges](https://help.etsy.com/hc/en-us/articles/115015440807-How-to-Return-or-Exchange-an-Item-on-Etsy). Use current official jurisdiction-specific sources for legal questions. Do not give blanket denials for personalized or digital goods.
+
+## Separate audiences
+
+For a public complaint about an unclear download, a public draft might read “I’m sorry the download instructions were unclear. I’m happy to help with file access through Etsy Messages.” Only say instructions were updated if that actually happened. Give the actual account-specific troubleshooting steps in private. Never paste internal case notes into a public reply.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Etsy Customer Service Skill"
+  short_description: "Triage Etsy messages and draft customer replies"
+  default_prompt: "Use $etsy-customer-service-skill to draft a buyer reply and flag any decisions I need to make before sending it."
